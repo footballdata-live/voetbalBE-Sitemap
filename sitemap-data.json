@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-11-30",
+ "laatsteWijziging": null,
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1486,
+   "threads": 1489,
    "paginas": 50,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 9,
@@ -18,61 +18,61 @@
    "ouder": null,
    "threads": 96,
    "paginas": 4,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 10,
    "naam": "Ligue 1",
    "pad": "/board/10/ligue-1",
    "ouder": 9,
-   "threads": 248,
+   "threads": 249,
    "paginas": 9,
-   "laatst": "2026-11-29"
+   "laatst": null
   },
   {
    "id": 11,
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 255,
+   "threads": 256,
    "paginas": 9,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 12,
    "naam": "Premier League",
    "pad": "/board/12/premier-league",
    "ouder": 9,
-   "threads": 448,
+   "threads": 450,
    "paginas": 15,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 13,
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 341,
+   "threads": 342,
    "paginas": 12,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 14,
    "naam": "Eredivisie",
    "pad": "/board/14/eredivisie",
    "ouder": 9,
-   "threads": 210,
-   "paginas": 7,
-   "laatst": "2026-11-30"
+   "threads": 213,
+   "paginas": 8,
+   "laatst": null
   },
   {
    "id": 15,
    "naam": "Serie A",
    "pad": "/board/15/serie",
    "ouder": 9,
-   "threads": 262,
+   "threads": 264,
    "paginas": 9,
-   "laatst": "2026-11-23"
+   "laatst": null
   },
   {
    "id": 16,
@@ -81,16 +81,16 @@
    "ouder": null,
    "threads": 69,
    "paginas": 3,
-   "laatst": "2026-11-28"
+   "laatst": null
   },
   {
    "id": 17,
    "naam": "Internationaal voetbal",
    "pad": "/board/17/internationaal-voetbal",
    "ouder": null,
-   "threads": 845,
+   "threads": 846,
    "paginas": 29,
-   "laatst": "2026-11-28"
+   "laatst": null
   },
   {
    "id": 18,
@@ -99,7 +99,7 @@
    "ouder": null,
    "threads": 1127,
    "paginas": 38,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 22,
@@ -108,7 +108,7 @@
    "ouder": null,
    "threads": 14,
    "paginas": 1,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 25,
@@ -117,7 +117,7 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 60,
@@ -126,25 +126,25 @@
    "ouder": 16,
    "threads": 304,
    "paginas": 11,
-   "laatst": "2026-11-29"
+   "laatst": null
   },
   {
    "id": 61,
    "naam": "Europa League",
    "pad": "/board/61/europa-league",
    "ouder": 16,
-   "threads": 284,
+   "threads": 285,
    "paginas": 10,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 62,
    "naam": "Champions League",
    "pad": "/board/62/champions-league",
    "ouder": 16,
-   "threads": 453,
+   "threads": 454,
    "paginas": 16,
-   "laatst": "2026-11-29"
+   "laatst": null
   },
   {
    "id": 72,
@@ -153,7 +153,7 @@
    "ouder": 89,
    "threads": 122,
    "paginas": 5,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 75,
@@ -162,16 +162,16 @@
    "ouder": 9,
    "threads": 55,
    "paginas": 2,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 76,
    "naam": "Andere competities",
    "pad": "/board/76/andere-competities",
    "ouder": 9,
-   "threads": 84,
+   "threads": 85,
    "paginas": 3,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 89,
@@ -189,7 +189,7 @@
    "ouder": 89,
    "threads": 117,
    "paginas": 4,
-   "laatst": "2026-11-29"
+   "laatst": null
   },
   {
    "id": 91,
@@ -198,7 +198,7 @@
    "ouder": 89,
    "threads": 93,
    "paginas": 4,
-   "laatst": "2026-11-30"
+   "laatst": null
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-11-30"
+   "laatst": null
   }
  ],
  "pages": [
