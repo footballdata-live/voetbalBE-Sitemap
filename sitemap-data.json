@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-02",
+ "laatsteWijziging": "2026-12-03",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1490,
+   "threads": 1491,
    "paginas": 50,
-   "laatst": "2026-12-02"
+   "laatst": "2026-12-03"
   },
   {
    "id": 9,
@@ -34,18 +34,18 @@
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 256,
+   "threads": 257,
    "paginas": 9,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 12,
    "naam": "Premier League",
    "pad": "/board/12/premier-league",
    "ouder": 9,
-   "threads": 450,
-   "paginas": 15,
-   "laatst": null
+   "threads": 452,
+   "paginas": 16,
+   "laatst": "2026-12-03"
   },
   {
    "id": 13,
@@ -54,7 +54,7 @@
    "ouder": 9,
    "threads": 342,
    "paginas": 12,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 14,
@@ -88,9 +88,9 @@
    "naam": "Internationaal voetbal",
    "pad": "/board/17/internationaal-voetbal",
    "ouder": null,
-   "threads": 846,
+   "threads": 847,
    "paginas": 29,
-   "laatst": "2026-12-02"
+   "laatst": "2026-12-03"
   },
   {
    "id": 18,
@@ -99,7 +99,7 @@
    "ouder": null,
    "threads": 1127,
    "paginas": 38,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 22,
@@ -117,16 +117,16 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 60,
    "naam": "Europa Conference League",
    "pad": "/board/60/europa-conference-league",
    "ouder": 16,
-   "threads": 304,
+   "threads": 305,
    "paginas": 11,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 61,
@@ -189,7 +189,7 @@
    "ouder": 89,
    "threads": 117,
    "paginas": 4,
-   "laatst": null
+   "laatst": "2026-12-03"
   },
   {
    "id": 91,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": null
+   "laatst": "2026-12-03"
   }
  ],
  "pages": [
