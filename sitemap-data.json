@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-03",
+ "laatsteWijziging": "2026-12-04",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1491,
+   "threads": 1493,
    "paginas": 50,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   },
   {
    "id": 9,
@@ -45,7 +45,7 @@
    "ouder": 9,
    "threads": 452,
    "paginas": 16,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   },
   {
    "id": 13,
@@ -90,16 +90,16 @@
    "ouder": null,
    "threads": 847,
    "paginas": 29,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   },
   {
    "id": 18,
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1127,
+   "threads": 1128,
    "paginas": 38,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   },
   {
    "id": 22,
@@ -169,9 +169,9 @@
    "naam": "Andere competities",
    "pad": "/board/76/andere-competities",
    "ouder": 9,
-   "threads": 85,
+   "threads": 86,
    "paginas": 3,
-   "laatst": null
+   "laatst": "2026-12-04"
   },
   {
    "id": 89,
@@ -187,9 +187,9 @@
    "naam": "Challenger Pro League",
    "pad": "/board/90/challenger-pro-league",
    "ouder": 89,
-   "threads": 117,
+   "threads": 118,
    "paginas": 4,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   },
   {
    "id": 91,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-04"
   }
  ],
  "pages": [
