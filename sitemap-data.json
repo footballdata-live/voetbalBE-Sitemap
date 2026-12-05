@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-04",
+ "laatsteWijziging": "2026-12-05",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1493,
+   "threads": 1494,
    "paginas": 50,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-05"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 96,
    "paginas": 4,
-   "laatst": null
+   "laatst": "2026-12-05"
   },
   {
    "id": 10,
@@ -72,7 +72,7 @@
    "ouder": 9,
    "threads": 264,
    "paginas": 9,
-   "laatst": null
+   "laatst": "2026-12-05"
   },
   {
    "id": 16,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1128,
+   "threads": 1130,
    "paginas": 38,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-05"
   },
   {
    "id": 22,
@@ -151,9 +151,9 @@
    "naam": "Croky Cup",
    "pad": "/board/72/croky-cup",
    "ouder": 89,
-   "threads": 122,
+   "threads": 124,
    "paginas": 5,
-   "laatst": null
+   "laatst": "2026-12-05"
   },
   {
    "id": 75,
@@ -171,7 +171,7 @@
    "ouder": 9,
    "threads": 86,
    "paginas": 3,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-05"
   },
   {
    "id": 89,
@@ -187,9 +187,9 @@
    "naam": "Challenger Pro League",
    "pad": "/board/90/challenger-pro-league",
    "ouder": 89,
-   "threads": 118,
+   "threads": 119,
    "paginas": 4,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-05"
   },
   {
    "id": 91,
@@ -198,7 +198,7 @@
    "ouder": 89,
    "threads": 93,
    "paginas": 4,
-   "laatst": null
+   "laatst": "2026-12-05"
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-05"
   }
  ],
  "pages": [
