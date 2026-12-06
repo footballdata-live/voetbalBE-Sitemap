@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-05",
+ "laatsteWijziging": "2026-12-06",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1494,
+   "threads": 1495,
    "paginas": 50,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   },
   {
    "id": 9,
@@ -34,9 +34,9 @@
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 257,
+   "threads": 258,
    "paginas": 9,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-06"
   },
   {
    "id": 12,
@@ -45,7 +45,7 @@
    "ouder": 9,
    "threads": 452,
    "paginas": 16,
-   "laatst": "2026-12-04"
+   "laatst": "2026-12-06"
   },
   {
    "id": 13,
@@ -63,7 +63,7 @@
    "ouder": 9,
    "threads": 213,
    "paginas": 8,
-   "laatst": null
+   "laatst": "2026-12-06"
   },
   {
    "id": 15,
@@ -72,7 +72,7 @@
    "ouder": 9,
    "threads": 264,
    "paginas": 9,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   },
   {
    "id": 16,
@@ -99,7 +99,7 @@
    "ouder": null,
    "threads": 1130,
    "paginas": 38,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   },
   {
    "id": 22,
@@ -153,7 +153,7 @@
    "ouder": 89,
    "threads": 124,
    "paginas": 5,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   },
   {
    "id": 75,
@@ -178,9 +178,9 @@
    "naam": "Belgisch voetbal",
    "pad": "/board/89/belgisch-voetbal",
    "ouder": null,
-   "threads": 31,
+   "threads": 32,
    "paginas": 2,
-   "laatst": null
+   "laatst": "2026-12-06"
   },
   {
    "id": 90,
@@ -198,7 +198,7 @@
    "ouder": 89,
    "threads": 93,
    "paginas": 4,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-06"
   }
  ],
  "pages": [
