@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-07",
+ "laatsteWijziging": "2026-12-08",
  "boards": [
   {
    "id": 4,
@@ -9,7 +9,7 @@
    "ouder": 89,
    "threads": 1496,
    "paginas": 50,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 9,
@@ -25,63 +25,63 @@
    "naam": "Ligue 1",
    "pad": "/board/10/ligue-1",
    "ouder": 9,
-   "threads": 249,
+   "threads": 251,
    "paginas": 9,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 11,
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 258,
+   "threads": 259,
    "paginas": 9,
-   "laatst": "2026-12-06"
+   "laatst": "2026-12-08"
   },
   {
    "id": 12,
    "naam": "Premier League",
    "pad": "/board/12/premier-league",
    "ouder": 9,
-   "threads": 453,
+   "threads": 456,
    "paginas": 16,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 13,
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 342,
+   "threads": 344,
    "paginas": 12,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 14,
    "naam": "Eredivisie",
    "pad": "/board/14/eredivisie",
    "ouder": 9,
-   "threads": 213,
+   "threads": 214,
    "paginas": 8,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 15,
    "naam": "Serie A",
    "pad": "/board/15/serie",
    "ouder": 9,
-   "threads": 264,
+   "threads": 265,
    "paginas": 9,
-   "laatst": "2026-12-06"
+   "laatst": "2026-12-08"
   },
   {
    "id": 16,
    "naam": "Europees voetbal",
    "pad": "/board/16/europees-voetbal",
    "ouder": null,
-   "threads": 69,
+   "threads": 70,
    "paginas": 3,
-   "laatst": null
+   "laatst": "2026-12-08"
   },
   {
    "id": 17,
@@ -90,16 +90,16 @@
    "ouder": null,
    "threads": 848,
    "paginas": 29,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 18,
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1131,
+   "threads": 1132,
    "paginas": 38,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 22,
@@ -151,9 +151,9 @@
    "naam": "Croky Cup",
    "pad": "/board/72/croky-cup",
    "ouder": 89,
-   "threads": 129,
+   "threads": 130,
    "paginas": 5,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-08"
   },
   {
    "id": 75,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-06"
+   "laatst": "2026-12-08"
   }
  ],
  "pages": [
