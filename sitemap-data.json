@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-09",
+ "laatsteWijziging": "2026-12-10",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1497,
+   "threads": 1498,
    "paginas": 50,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-10"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 96,
    "paginas": 4,
-   "laatst": "2026-12-07"
+   "laatst": "2026-12-10"
   },
   {
    "id": 10,
@@ -45,7 +45,7 @@
    "ouder": 9,
    "threads": 458,
    "paginas": 16,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-10"
   },
   {
    "id": 13,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1132,
+   "threads": 1133,
    "paginas": 38,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-10"
   },
   {
    "id": 22,
@@ -142,9 +142,9 @@
    "naam": "Champions League",
    "pad": "/board/62/champions-league",
    "ouder": 16,
-   "threads": 455,
+   "threads": 459,
    "paginas": 16,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-10"
   },
   {
    "id": 72,
@@ -178,9 +178,9 @@
    "naam": "Belgisch voetbal",
    "pad": "/board/89/belgisch-voetbal",
    "ouder": null,
-   "threads": 32,
+   "threads": 33,
    "paginas": 2,
-   "laatst": "2026-12-06"
+   "laatst": "2026-12-10"
   },
   {
    "id": 90,
