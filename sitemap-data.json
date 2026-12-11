@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-10",
+ "laatsteWijziging": "2026-12-11",
  "boards": [
   {
    "id": 4,
@@ -9,16 +9,16 @@
    "ouder": 89,
    "threads": 1498,
    "paginas": 50,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-11"
   },
   {
    "id": 9,
    "naam": "Buitenlands voetbal",
    "pad": "/board/9/buitenlands-voetbal",
    "ouder": null,
-   "threads": 96,
+   "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-11"
   },
   {
    "id": 10,
@@ -52,9 +52,9 @@
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 344,
+   "threads": 345,
    "paginas": 12,
-   "laatst": "2026-12-08"
+   "laatst": "2026-12-11"
   },
   {
    "id": 14,
@@ -88,9 +88,9 @@
    "naam": "Internationaal voetbal",
    "pad": "/board/17/internationaal-voetbal",
    "ouder": null,
-   "threads": 848,
+   "threads": 849,
    "paginas": 29,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-11"
   },
   {
    "id": 18,
@@ -99,7 +99,7 @@
    "ouder": null,
    "threads": 1133,
    "paginas": 38,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-11"
   },
   {
    "id": 22,
@@ -124,27 +124,27 @@
    "naam": "Europa Conference League",
    "pad": "/board/60/europa-conference-league",
    "ouder": 16,
-   "threads": 305,
+   "threads": 308,
    "paginas": 11,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-11"
   },
   {
    "id": 61,
    "naam": "Europa League",
    "pad": "/board/61/europa-league",
    "ouder": 16,
-   "threads": 285,
+   "threads": 288,
    "paginas": 10,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-11"
   },
   {
    "id": 62,
    "naam": "Champions League",
    "pad": "/board/62/champions-league",
    "ouder": 16,
-   "threads": 459,
+   "threads": 460,
    "paginas": 16,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-11"
   },
   {
    "id": 72,
