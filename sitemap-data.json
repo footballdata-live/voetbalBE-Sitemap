@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-11",
+ "laatsteWijziging": "2026-12-12",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1498,
+   "threads": 1499,
    "paginas": 50,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 10,
@@ -54,7 +54,7 @@
    "ouder": 9,
    "threads": 345,
    "paginas": 12,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 14,
@@ -79,27 +79,27 @@
    "naam": "Europees voetbal",
    "pad": "/board/16/europees-voetbal",
    "ouder": null,
-   "threads": 70,
+   "threads": 71,
    "paginas": 3,
-   "laatst": "2026-12-08"
+   "laatst": "2026-12-12"
   },
   {
    "id": 17,
    "naam": "Internationaal voetbal",
    "pad": "/board/17/internationaal-voetbal",
    "ouder": null,
-   "threads": 849,
+   "threads": 850,
    "paginas": 29,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 18,
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1133,
+   "threads": 1134,
    "paginas": 38,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 22,
@@ -108,7 +108,7 @@
    "ouder": null,
    "threads": 14,
    "paginas": 1,
-   "laatst": null
+   "laatst": "2026-12-12"
   },
   {
    "id": 25,
@@ -117,16 +117,16 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-12-03"
+   "laatst": "2026-12-12"
   },
   {
    "id": 60,
    "naam": "Europa Conference League",
    "pad": "/board/60/europa-conference-league",
    "ouder": 16,
-   "threads": 308,
+   "threads": 309,
    "paginas": 11,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 61,
@@ -135,7 +135,7 @@
    "ouder": 16,
    "threads": 288,
    "paginas": 10,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-12"
   },
   {
    "id": 62,
@@ -198,7 +198,7 @@
    "ouder": 89,
    "threads": 93,
    "paginas": 4,
-   "laatst": "2026-12-06"
+   "laatst": "2026-12-12"
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-12"
   }
  ],
  "pages": [
