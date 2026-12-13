@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-12",
+ "laatsteWijziging": "2026-12-13",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1499,
+   "threads": 1500,
    "paginas": 50,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 10,
@@ -27,25 +27,25 @@
    "ouder": 9,
    "threads": 251,
    "paginas": 9,
-   "laatst": "2026-12-09"
+   "laatst": "2026-12-13"
   },
   {
    "id": 11,
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 259,
+   "threads": 260,
    "paginas": 9,
-   "laatst": "2026-12-08"
+   "laatst": "2026-12-13"
   },
   {
    "id": 12,
    "naam": "Premier League",
    "pad": "/board/12/premier-league",
    "ouder": 9,
-   "threads": 458,
+   "threads": 459,
    "paginas": 16,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-13"
   },
   {
    "id": 13,
@@ -54,7 +54,7 @@
    "ouder": 9,
    "threads": 345,
    "paginas": 12,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 14,
@@ -70,9 +70,9 @@
    "naam": "Serie A",
    "pad": "/board/15/serie",
    "ouder": 9,
-   "threads": 265,
+   "threads": 266,
    "paginas": 9,
-   "laatst": "2026-12-08"
+   "laatst": "2026-12-13"
   },
   {
    "id": 16,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1134,
+   "threads": 1135,
    "paginas": 38,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 22,
@@ -117,16 +117,16 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 60,
    "naam": "Europa Conference League",
    "pad": "/board/60/europa-conference-league",
    "ouder": 16,
-   "threads": 309,
+   "threads": 310,
    "paginas": 11,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-13"
   },
   {
    "id": 61,
@@ -142,9 +142,9 @@
    "naam": "Champions League",
    "pad": "/board/62/champions-league",
    "ouder": 16,
-   "threads": 460,
+   "threads": 461,
    "paginas": 16,
-   "laatst": "2026-12-11"
+   "laatst": "2026-12-13"
   },
   {
    "id": 72,
