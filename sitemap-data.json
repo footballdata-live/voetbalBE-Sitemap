@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-13",
+ "laatsteWijziging": "2026-12-14",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1500,
-   "paginas": 50,
-   "laatst": "2026-12-13"
+   "threads": 1502,
+   "paginas": 51,
+   "laatst": "2026-12-14"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 10,
@@ -27,52 +27,52 @@
    "ouder": 9,
    "threads": 251,
    "paginas": 9,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 11,
    "naam": "Bundesliga",
    "pad": "/board/11/bundesliga",
    "ouder": 9,
-   "threads": 260,
+   "threads": 262,
    "paginas": 9,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 12,
    "naam": "Premier League",
    "pad": "/board/12/premier-league",
    "ouder": 9,
-   "threads": 459,
+   "threads": 461,
    "paginas": 16,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 13,
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 345,
+   "threads": 347,
    "paginas": 12,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 14,
    "naam": "Eredivisie",
    "pad": "/board/14/eredivisie",
    "ouder": 9,
-   "threads": 214,
+   "threads": 216,
    "paginas": 8,
-   "laatst": "2026-12-08"
+   "laatst": "2026-12-14"
   },
   {
    "id": 15,
    "naam": "Serie A",
    "pad": "/board/15/serie",
    "ouder": 9,
-   "threads": 266,
+   "threads": 269,
    "paginas": 9,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 16,
@@ -81,7 +81,7 @@
    "ouder": null,
    "threads": 71,
    "paginas": 3,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-14"
   },
   {
    "id": 17,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1135,
+   "threads": 1137,
    "paginas": 38,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 22,
@@ -108,7 +108,7 @@
    "ouder": null,
    "threads": 14,
    "paginas": 1,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-14"
   },
   {
    "id": 25,
@@ -117,7 +117,7 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-14"
   },
   {
    "id": 60,
@@ -133,9 +133,9 @@
    "naam": "Europa League",
    "pad": "/board/61/europa-league",
    "ouder": 16,
-   "threads": 288,
+   "threads": 289,
    "paginas": 10,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-14"
   },
   {
    "id": 62,
@@ -180,16 +180,16 @@
    "ouder": null,
    "threads": 33,
    "paginas": 2,
-   "laatst": "2026-12-10"
+   "laatst": "2026-12-14"
   },
   {
    "id": 90,
    "naam": "Challenger Pro League",
    "pad": "/board/90/challenger-pro-league",
    "ouder": 89,
-   "threads": 119,
+   "threads": 120,
    "paginas": 4,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-14"
   },
   {
    "id": 91,
@@ -198,7 +198,7 @@
    "ouder": 89,
    "threads": 93,
    "paginas": 4,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-14"
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 28,
    "paginas": 1,
-   "laatst": "2026-12-12"
+   "laatst": "2026-12-14"
   }
  ],
  "pages": [
