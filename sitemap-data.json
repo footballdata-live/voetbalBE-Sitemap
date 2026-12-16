@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-15",
+ "laatsteWijziging": "2026-12-16",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1504,
+   "threads": 1506,
    "paginas": 51,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 9,
@@ -52,9 +52,9 @@
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 347,
+   "threads": 348,
    "paginas": 12,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 14,
@@ -63,7 +63,7 @@
    "ouder": 9,
    "threads": 216,
    "paginas": 8,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 15,
@@ -81,7 +81,7 @@
    "ouder": null,
    "threads": 72,
    "paginas": 3,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 17,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1138,
+   "threads": 1140,
    "paginas": 38,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 22,
@@ -135,7 +135,7 @@
    "ouder": 16,
    "threads": 290,
    "paginas": 10,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-16"
   },
   {
    "id": 62,
