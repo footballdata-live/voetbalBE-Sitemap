@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-17",
+ "laatsteWijziging": "2026-12-18",
  "boards": [
   {
    "id": 4,
@@ -9,7 +9,7 @@
    "ouder": 89,
    "threads": 1506,
    "paginas": 51,
-   "laatst": "2026-12-17"
+   "laatst": "2026-12-18"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-17"
+   "laatst": "2026-12-18"
   },
   {
    "id": 10,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1142,
+   "threads": 1144,
    "paginas": 39,
-   "laatst": "2026-12-17"
+   "laatst": "2026-12-18"
   },
   {
    "id": 22,
@@ -124,27 +124,27 @@
    "naam": "Europa Conference League",
    "pad": "/board/60/europa-conference-league",
    "ouder": 16,
-   "threads": 310,
+   "threads": 311,
    "paginas": 11,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-18"
   },
   {
    "id": 61,
    "naam": "Europa League",
    "pad": "/board/61/europa-league",
    "ouder": 16,
-   "threads": 290,
+   "threads": 291,
    "paginas": 10,
-   "laatst": "2026-12-17"
+   "laatst": "2026-12-18"
   },
   {
    "id": 62,
    "naam": "Champions League",
    "pad": "/board/62/champions-league",
    "ouder": 16,
-   "threads": 461,
+   "threads": 462,
    "paginas": 16,
-   "laatst": "2026-12-13"
+   "laatst": "2026-12-18"
   },
   {
    "id": 72,
@@ -171,7 +171,7 @@
    "ouder": 9,
    "threads": 86,
    "paginas": 3,
-   "laatst": "2026-12-05"
+   "laatst": "2026-12-18"
   },
   {
    "id": 89,
