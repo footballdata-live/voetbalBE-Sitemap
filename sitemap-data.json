@@ -1,15 +1,15 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-19",
+ "laatsteWijziging": "2026-12-20",
  "boards": [
   {
    "id": 4,
    "naam": "Jupiler Pro League",
    "pad": "/board/4/jupiler-pro-league",
    "ouder": 89,
-   "threads": 1509,
+   "threads": 1510,
    "paginas": 51,
-   "laatst": "2026-12-19"
+   "laatst": "2026-12-20"
   },
   {
    "id": 9,
@@ -18,7 +18,7 @@
    "ouder": null,
    "threads": 97,
    "paginas": 4,
-   "laatst": "2026-12-19"
+   "laatst": "2026-12-20"
   },
   {
    "id": 10,
@@ -36,7 +36,7 @@
    "ouder": 9,
    "threads": 262,
    "paginas": 9,
-   "laatst": "2026-12-14"
+   "laatst": "2026-12-20"
   },
   {
    "id": 12,
@@ -45,16 +45,16 @@
    "ouder": 9,
    "threads": 461,
    "paginas": 16,
-   "laatst": "2026-12-15"
+   "laatst": "2026-12-20"
   },
   {
    "id": 13,
    "naam": "La Liga",
    "pad": "/board/13/la-liga",
    "ouder": 9,
-   "threads": 348,
+   "threads": 349,
    "paginas": 12,
-   "laatst": "2026-12-16"
+   "laatst": "2026-12-20"
   },
   {
    "id": 14,
@@ -70,9 +70,9 @@
    "naam": "Serie A",
    "pad": "/board/15/serie",
    "ouder": 9,
-   "threads": 270,
-   "paginas": 9,
-   "laatst": "2026-12-19"
+   "threads": 272,
+   "paginas": 10,
+   "laatst": "2026-12-20"
   },
   {
    "id": 16,
@@ -88,7 +88,7 @@
    "naam": "Internationaal voetbal",
    "pad": "/board/17/internationaal-voetbal",
    "ouder": null,
-   "threads": 850,
+   "threads": 851,
    "paginas": 29,
    "laatst": "2026-12-12"
   },
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1144,
+   "threads": 1145,
    "paginas": 39,
-   "laatst": "2026-12-19"
+   "laatst": "2026-12-20"
   },
   {
    "id": 22,
@@ -117,7 +117,7 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-12-19"
+   "laatst": "2026-12-20"
   },
   {
    "id": 60,
@@ -169,7 +169,7 @@
    "naam": "Andere competities",
    "pad": "/board/76/andere-competities",
    "ouder": 9,
-   "threads": 86,
+   "threads": 85,
    "paginas": 3,
    "laatst": "2026-12-18"
   },
@@ -187,9 +187,9 @@
    "naam": "Challenger Pro League",
    "pad": "/board/90/challenger-pro-league",
    "ouder": 89,
-   "threads": 120,
-   "paginas": 4,
-   "laatst": "2026-12-14"
+   "threads": 121,
+   "paginas": 5,
+   "laatst": "2026-12-20"
   },
   {
    "id": 91,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 29,
    "paginas": 1,
-   "laatst": "2026-12-19"
+   "laatst": "2026-12-20"
   }
  ],
  "pages": [
