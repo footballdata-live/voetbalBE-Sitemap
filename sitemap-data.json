@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-24",
+ "laatsteWijziging": "2026-12-26",
  "boards": [
   {
    "id": 4,
@@ -9,7 +9,7 @@
    "ouder": 89,
    "threads": 1517,
    "paginas": 51,
-   "laatst": "2026-12-24"
+   "laatst": "2026-12-26"
   },
   {
    "id": 9,
@@ -97,9 +97,9 @@
    "naam": "De Zijlijn",
    "pad": "/board/18/de-zijlijn",
    "ouder": null,
-   "threads": 1149,
+   "threads": 1152,
    "paginas": 39,
-   "laatst": "2026-12-24"
+   "laatst": "2026-12-26"
   },
   {
    "id": 22,
@@ -169,18 +169,18 @@
    "naam": "Andere competities",
    "pad": "/board/76/andere-competities",
    "ouder": 9,
-   "threads": 85,
+   "threads": 86,
    "paginas": 3,
-   "laatst": "2026-12-22"
+   "laatst": "2026-12-26"
   },
   {
    "id": 89,
    "naam": "Belgisch voetbal",
    "pad": "/board/89/belgisch-voetbal",
    "ouder": null,
-   "threads": 34,
+   "threads": 35,
    "paginas": 2,
-   "laatst": "2026-12-21"
+   "laatst": "2026-12-26"
   },
   {
    "id": 90,
@@ -196,9 +196,9 @@
    "naam": "Amateurvoetbal",
    "pad": "/board/91/amateurvoetbal",
    "ouder": 89,
-   "threads": 93,
+   "threads": 94,
    "paginas": 4,
-   "laatst": "2026-12-14"
+   "laatst": "2026-12-26"
   },
   {
    "id": 95,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 29,
    "paginas": 1,
-   "laatst": "2026-12-23"
+   "laatst": "2026-12-26"
   }
  ],
  "pages": [
