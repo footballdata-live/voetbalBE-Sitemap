@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "laatsteWijziging": "2026-12-29",
+ "laatsteWijziging": "2026-12-30",
  "boards": [
   {
    "id": 4,
@@ -9,7 +9,7 @@
    "ouder": 89,
    "threads": 1526,
    "paginas": 51,
-   "laatst": "2026-12-29"
+   "laatst": "2026-12-30"
   },
   {
    "id": 9,
@@ -45,7 +45,7 @@
    "ouder": 9,
    "threads": 471,
    "paginas": 16,
-   "laatst": "2026-12-29"
+   "laatst": "2026-12-30"
   },
   {
    "id": 13,
@@ -99,7 +99,7 @@
    "ouder": null,
    "threads": 1155,
    "paginas": 39,
-   "laatst": "2026-12-29"
+   "laatst": "2026-12-30"
   },
   {
    "id": 22,
@@ -117,7 +117,7 @@
    "ouder": 89,
    "threads": 306,
    "paginas": 11,
-   "laatst": "2026-12-29"
+   "laatst": "2026-12-30"
   },
   {
    "id": 60,
@@ -160,9 +160,9 @@
    "naam": "Liga Portugal",
    "pad": "/board/75/liga-portugal",
    "ouder": 9,
-   "threads": 55,
+   "threads": 56,
    "paginas": 2,
-   "laatst": null
+   "laatst": "2026-12-30"
   },
   {
    "id": 76,
@@ -207,7 +207,7 @@
    "ouder": null,
    "threads": 29,
    "paginas": 1,
-   "laatst": "2026-12-29"
+   "laatst": "2026-12-30"
   }
  ],
  "pages": [
